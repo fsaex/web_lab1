@@ -1,0 +1,11 @@
+{
+  "name": "Lab 1",
+  "image": "node:22-bookworm",
+  "forwardPorts": [
+    5173
+  ],
+  "postCreateCommand": "npm ci --no-audit --no-fund",
+  "mounts": [
+    "source=variant11-lab1-modules,target=${containerWorkspaceFolder}/node_modules,type=volume"
+  ]
+}
